@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650">
+<defs>
+  <linearGradient id="bg2" x2="1" y2="1"><stop stop-color="#111d2a"/><stop offset="1" stop-color="#080d15"/></linearGradient>
+  <linearGradient id="panel2" x2="0" y2="1"><stop stop-color="#172434"/><stop offset="1" stop-color="#101a27"/></linearGradient>
+  <linearGradient id="blue2" x2="1" y2="1"><stop stop-color="#168be8"/><stop offset="1" stop-color="#0757a8"/></linearGradient>
+  <linearGradient id="map2" x2="0" y2="1"><stop stop-color="#4d7590"/><stop offset=".52" stop-color="#b4a17d"/><stop offset="1" stop-color="#263f39"/></linearGradient>
+</defs>
+<rect width="1600" height="650" rx="18" fill="url(#bg2)"/>
+<rect x="1" y="1" width="1598" height="648" rx="18" fill="none" stroke="#314253"/>
+<rect x="1" y="1" width="1598" height="56" rx="18" fill="#0d1723"/>
+<path d="M1 56H1599" stroke="#27384a"/>
+<path d="M30 39L49 12L68 39H56L49 29L42 39Z" fill="#29a7f4"/><path d="M49 29L56 39H42Z" fill="#a7e3ff"/>
+<text x="82" y="29" fill="#f1f6fb" font-size="22" font-family="Segoe UI,Arial" font-weight="700">Aurora Rust Server Manager</text>
+<text x="82" y="45" fill="#8294a8" font-size="10" letter-spacing="1.3" font-family="Segoe UI,Arial">CUSTOM SERVER ADMINISTRATION</text>
+<rect x="1260" y="13" width="310" height="30" rx="8" fill="#302719" stroke="#a87a35"/>
+<text x="1415" y="32" fill="#f4c778" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" font-weight="700" letter-spacing=".8">AI CONCEPT MOCKUP · NOT FUNCTIONAL UI</text>
+<rect x="1" y="57" width="215" height="592" fill="#0b1420"/><path d="M216 57V649" stroke="#27384a"/>
+<g font-family="Segoe UI,Arial" font-size="15" fill="#a9b8c8">
+  <text x="48" y="105">⌂  Dashboard</text>
+  <rect x="15" y="126" width="185" height="39" rx="8" fill="#123a5c" stroke="#176eaa"/><rect x="15" y="126" width="4" height="39" rx="2" fill="#2aa7f4"/>
+  <text x="48" y="151" fill="#eaf6ff" font-weight="700">⚙  Server Settings</text>
+  <text x="48" y="199">▦  Plugins &amp; Mods</text><text x="48" y="245">◈  Maps &amp; World</text><text x="48" y="291">♟  Players &amp; Admin</text><text x="48" y="337">▤  Console &amp; Logs</text><text x="48" y="383">▣  Backups &amp; Recovery</text><text x="48" y="429">↻  Updates</text><text x="48" y="475">⌁  Monitoring</text><text x="48" y="521">☷  Settings</text>
+</g>
+<path d="M22 562H194" stroke="#29394a"/><path d="M52 605L80 568L108 605H92L80 589L68 605Z" fill="#1c91d9"/>
+<text x="119" y="592" fill="#d9e8f5" font-size="18" font-family="Segoe UI,Arial" font-weight="700">AURORA</text><text x="119" y="609" fill="#75899e" font-size="9" letter-spacing="2" font-family="Segoe UI,Arial">SERVER MANAGER</text>
+
+<text x="250" y="93" fill="#f4f8fc" font-size="28" font-family="Segoe UI,Arial" font-weight="700">Server Configuration</text>
+<text x="250" y="116" fill="#8ea1b5" font-size="14" font-family="Segoe UI,Arial">Explore custom gameplay, plugin and world settings in one place.</text>
+<g font-family="Segoe UI,Arial" font-size="13" font-weight="700">
+  <rect x="250" y="136" width="148" height="38" rx="8" fill="url(#blue2)" stroke="#2699e9"/><text x="324" y="160" text-anchor="middle" fill="#fff">◈  Gameplay</text>
+  <rect x="407" y="136" width="126" height="38" rx="8" fill="#172535" stroke="#31485c"/><text x="470" y="160" text-anchor="middle" fill="#aebfd0">Loot</text>
+  <rect x="542" y="136" width="145" height="38" rx="8" fill="#172535" stroke="#31485c"/><text x="614" y="160" text-anchor="middle" fill="#aebfd0">Crafting</text>
+  <rect x="696" y="136" width="138" height="38" rx="8" fill="#172535" stroke="#31485c"/><text x="765" y="160" text-anchor="middle" fill="#aebfd0">Economy</text>
+  <rect x="843" y="136" width="132" height="38" rx="8" fill="#172535" stroke="#31485c"/><text x="909" y="160" text-anchor="middle" fill="#aebfd0">Plugins</text>
+  <rect x="984" y="136" width="125" height="38" rx="8" fill="#172535" stroke="#31485c"/><text x="1046" y="160" text-anchor="middle" fill="#aebfd0">World</text>
+  <rect x="1118" y="136" width="145" height="38" rx="8" fill="#172535" stroke="#31485c"/><text x="1190" y="160" text-anchor="middle" fill="#aebfd0">Backups</text>
+</g>
+
+<rect x="250" y="193" width="375" height="378" rx="13" fill="url(#panel2)" stroke="#304457"/>
+<text x="273" y="227" fill="#edf4fa" font-size="18" font-family="Segoe UI,Arial" font-weight="700">Gameplay Settings</text>
+<text x="273" y="249" fill="#8297aa" font-size="12" font-family="Segoe UI,Arial">Core rules and player experience</text>
+<g font-family="Segoe UI,Arial" font-size="12">
+  <text x="273" y="283" fill="#8ea1b5">Server Name</text><rect x="273" y="293" width="329" height="34" rx="6" fill="#0b1420" stroke="#34495c"/><text x="287" y="315" fill="#dce7f0">Aurora Prim</text>
+  <text x="273" y="354" fill="#8ea1b5">Server Description</text><rect x="273" y="364" width="329" height="51" rx="6" fill="#0b1420" stroke="#34495c"/><text x="287" y="385" fill="#dce7f0">Custom medieval survival experience</text><text x="287" y="402" fill="#dce7f0">with enhanced building and events.</text>
+  <text x="273" y="448" fill="#b5c3d0">Maximum Players</text><rect x="500" y="430" width="102" height="30" rx="6" fill="#0b1420" stroke="#34495c"/><text x="551" y="450" text-anchor="middle" fill="#e6edf5">100</text>
+  <text x="273" y="488" fill="#b5c3d0">PvP Enabled</text><rect x="559" y="472" width="43" height="22" rx="11" fill="#0e754f"/><circle cx="589" cy="483" r="8" fill="#d8fff0"/>
+  <text x="273" y="522" fill="#b5c3d0">Raiding Enabled</text><rect x="559" y="506" width="43" height="22" rx="11" fill="#0e754f"/><circle cx="589" cy="517" r="8" fill="#d8fff0"/>
+  <text x="273" y="556" fill="#b5c3d0">Decay Enabled</text><rect x="559" y="540" width="43" height="22" rx="11" fill="#0e754f"/><circle cx="589" cy="551" r="8" fill="#d8fff0"/>
+</g>
+
+<rect x="645" y="193" width="310" height="378" rx="13" fill="url(#panel2)" stroke="#304457"/>
+<text x="668" y="227" fill="#edf4fa" font-size="18" font-family="Segoe UI,Arial" font-weight="700">Gameplay Modifiers</text>
+<text x="668" y="249" fill="#8297aa" font-size="12" font-family="Segoe UI,Arial">Illustrative rate controls</text>
+<g font-family="Segoe UI,Arial" font-size="12">
+  <text x="668" y="290" fill="#b5c3d0">Gather Rate</text><text x="927" y="290" text-anchor="end" fill="#dce7f0">1.5×</text><rect x="668" y="303" width="260" height="6" rx="3" fill="#263b50"/><rect x="668" y="303" width="116" height="6" rx="3" fill="#168be8"/><circle cx="784" cy="306" r="7" fill="#66c5ff"/>
+  <text x="668" y="344" fill="#b5c3d0">Resource Spawn</text><text x="927" y="344" text-anchor="end" fill="#dce7f0">1.4×</text><rect x="668" y="357" width="260" height="6" rx="3" fill="#263b50"/><rect x="668" y="357" width="108" height="6" rx="3" fill="#168be8"/><circle cx="776" cy="360" r="7" fill="#66c5ff"/>
+  <text x="668" y="398" fill="#b5c3d0">Component Drops</text><text x="927" y="398" text-anchor="end" fill="#dce7f0">2.0×</text><rect x="668" y="411" width="260" height="6" rx="3" fill="#263b50"/><rect x="668" y="411" width="160" height="6" rx="3" fill="#168be8"/><circle cx="828" cy="414" r="7" fill="#66c5ff"/>
+  <text x="668" y="452" fill="#b5c3d0">Crafting Speed</text><text x="927" y="452" text-anchor="end" fill="#dce7f0">1.8×</text><rect x="668" y="465" width="260" height="6" rx="3" fill="#263b50"/><rect x="668" y="465" width="148" height="6" rx="3" fill="#168be8"/><circle cx="816" cy="468" r="7" fill="#66c5ff"/>
+  <path d="M668 491H932" stroke="#2a3e52"/>
+  <text x="668" y="521" fill="#edf4fa" font-size="14" font-weight="700">Server Options</text>
+  <text x="668" y="550" fill="#b5c3d0">Night Cycle</text><rect x="876" y="534" width="43" height="22" rx="11" fill="#0e754f"/><circle cx="906" cy="545" r="8" fill="#d8fff0"/>
+</g>
+
+<rect x="975" y="193" width="285" height="378" rx="13" fill="url(#panel2)" stroke="#304457"/>
+<text x="998" y="227" fill="#edf4fa" font-size="18" font-family="Segoe UI,Arial" font-weight="700">Plugins &amp; Mods</text>
+<text x="998" y="249" fill="#8297aa" font-size="12" font-family="Segoe UI,Arial">Concept extension list</text>
+<g font-family="Segoe UI,Arial">
+  <g fill="#dce7f0" font-size="13"><text x="1035" y="294">Building Enhancements</text><text x="1035" y="339">Custom Events</text><text x="1035" y="384">Shop System</text><text x="1035" y="429">Kits</text><text x="1035" y="474">Teleportation</text><text x="1035" y="519">Economy Core</text></g>
+  <g fill="#5bc3f6"><rect x="999" y="277" width="24" height="24" rx="6"/><rect x="999" y="322" width="24" height="24" rx="6"/><rect x="999" y="367" width="24" height="24" rx="6"/><rect x="999" y="412" width="24" height="24" rx="6"/><rect x="999" y="457" width="24" height="24" rx="6"/><rect x="999" y="502" width="24" height="24" rx="6"/></g>
+  <g fill="#082033" font-size="13" font-weight="700"><text x="1011" y="294" text-anchor="middle">+</text><text x="1011" y="339" text-anchor="middle">+</text><text x="1011" y="384" text-anchor="middle">+</text><text x="1011" y="429" text-anchor="middle">+</text><text x="1011" y="474" text-anchor="middle">+</text><text x="1011" y="519" text-anchor="middle">+</text></g>
+  <g fill="#67dfa1" font-size="11"><text x="1238" y="294" text-anchor="end">● ON</text><text x="1238" y="339" text-anchor="end">● ON</text><text x="1238" y="384" text-anchor="end">● ON</text><text x="1238" y="429" text-anchor="end">● ON</text><text x="1238" y="474" text-anchor="end" fill="#9aa9b8">○ OFF</text><text x="1238" y="519" text-anchor="end">● ON</text></g>
+</g>
+
+<rect x="1280" y="193" width="260" height="378" rx="13" fill="url(#panel2)" stroke="#304457"/>
+<text x="1302" y="227" fill="#edf4fa" font-size="18" font-family="Segoe UI,Arial" font-weight="700">World / Map</text>
+<text x="1302" y="249" fill="#8297aa" font-size="12" font-family="Segoe UI,Arial">Current world concept</text>
+<rect x="1300" y="266" width="220" height="165" rx="8" fill="url(#map2)"/>
+<path d="M1300 380L1340 327L1370 359L1410 296L1450 350L1490 315L1520 363V431H1300Z" fill="#334e4b"/>
+<path d="M1340 327L1354 344L1331 344ZM1410 296L1431 325L1390 325ZM1490 315L1507 341L1472 341Z" fill="#d2c9b4"/>
+<path d="M1378 380V338L1393 325L1408 338V380Z" fill="#68503b"/><path d="M1374 339L1393 319L1412 339Z" fill="#8b6746"/>
+<rect x="1385" y="348" width="7" height="15" fill="#182733"/><rect x="1398" y="348" width="7" height="15" fill="#182733"/>
+<path d="M1300 396Q1350 373 1390 402T1520 391V431H1300Z" fill="#1e6a70" opacity=".85"/>
+<text x="1302" y="459" fill="#e3edf6" font-size="14" font-family="Segoe UI,Arial" font-weight="700">Aurora Medieval</text>
+<text x="1302" y="480" fill="#8499ad" font-size="11" font-family="Segoe UI,Arial">Custom world concept preview</text>
+<rect x="1300" y="501" width="220" height="42" rx="7" fill="#123a5c" stroke="#1e80c0"/>
+<text x="1410" y="527" fill="#dff3ff" text-anchor="middle" font-size="13" font-family="Segoe UI,Arial" font-weight="700">◈  Explore Map</text>
+
+<rect x="216" y="603" width="1383" height="46" fill="#0c1723"/><path d="M216 603H1599" stroke="#293c4f"/>
+<circle cx="250" cy="626" r="5" fill="#e3a64d"/><text x="265" y="631" fill="#b9c8d7" font-size="12" font-family="Segoe UI,Arial">Design exploration · Settings screen</text>
+<text x="1515" y="631" text-anchor="end" fill="#71869b" font-size="11" font-family="Segoe UI,Arial">EARLY DESIGN EXPLORATION</text>
+</svg>
