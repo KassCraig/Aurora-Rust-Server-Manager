@@ -8,7 +8,7 @@ This roadmap describes the intended direction. Dates and feature scope are not c
 - [x] Publish AI-generated interface concepts, clearly labelled as mockups.
 - [ ] Collect feedback from Rust server owners.
 - [ ] Document supported Rust server types, hosting environments, and plugin frameworks.
-- [ ] Define the initial supported Windows server workflow.
+- [x] Define an initial Windows inventory workflow with a read-only PowerShell utility.
 - [ ] Choose and document the open-source license before the first software release.
 
 ## Phase 1 — Technical foundation
@@ -16,7 +16,8 @@ This roadmap describes the intended direction. Dates and feature scope are not c
 - [ ] Define a safe local service/agent model for managing server processes.
 - [ ] Design configuration schemas, validation, and change previews.
 - [ ] Establish structured logging, diagnostics, and error reporting.
-- [ ] Add automated tests and a reproducible development environment.
+- [x] Add a PowerShell test harness for the inventory utility.
+- [ ] Add automated build and test checks for the full desktop application.
 
 ## Phase 2 — Core server operations
 - [ ] Add server installation and instance registration.
