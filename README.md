@@ -10,9 +10,9 @@ Our goal is simple: make powerful custom-server administration easier to underst
 
 ## Interface concepts
 
-The images below are **AI-generated design concepts** created to communicate the direction of the interface. They are not screenshots of a working application, and the example server metrics, plugin names, controls, and map are illustrative only.
+The image below is an **AI-generated design concept** created to communicate the direction of the interface. It is not a screenshot of a working application, and the example server metrics, plugin names, controls, and map are illustrative only.
 
-![Aurora Rust Server Manager — AI-generated interface concept](assets/aurora-rust-manager-concept.webp)
+![Aurora Rust Server Manager — AI-generated interface concept](assets/aurora-rust-manager-concept.jpg)
 
 ## What we're aiming to build
 
