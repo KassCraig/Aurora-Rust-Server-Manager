@@ -1,0 +1,21 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.secret
+
+# Local server data and generated output
+reports/
+backups/
+backup/
+*.log
+*.dmp
+*.sav
+
+# Build and IDE output
+bin/
+obj/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
