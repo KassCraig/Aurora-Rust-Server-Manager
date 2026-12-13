@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2a"/><stop offset="1" stop-color="#080d15"/></linearGradient>
+  <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#172434"/><stop offset="1" stop-color="#101a27"/></linearGradient>
+  <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#168be8"/><stop offset="1" stop-color="#0757a8"/></linearGradient>
+  <linearGradient id="scene" x2="0" y2="1"><stop stop-color="#263f57"/><stop offset=".52" stop-color="#9b7657"/><stop offset="1" stop-color="#182d2d"/></linearGradient>
+  <linearGradient id="gold" x2="1" y2="0"><stop stop-color="#e3a64d"/><stop offset="1" stop-color="#ffd58a"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1600" height="650" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1598" height="648" rx="18" fill="none" stroke="#314253"/>
+<rect x="1" y="1" width="1598" height="56" rx="18" fill="#0d1723"/>
+<path d="M1 56H1599" stroke="#27384a"/>
+<path d="M30 39L49 12L68 39H56L49 29L42 39Z" fill="#29a7f4"/>
+<path d="M49 29L56 39H42Z" fill="#a7e3ff"/>
+<text x="82" y="29" fill="#f1f6fb" font-size="22" font-family="Segoe UI,Arial" font-weight="700">Aurora Rust Server Manager</text>
+<text x="82" y="45" fill="#8294a8" font-size="10" letter-spacing="1.3" font-family="Segoe UI,Arial">CUSTOM SERVER ADMINISTRATION</text>
+<rect x="1260" y="13" width="310" height="30" rx="8" fill="#302719" stroke="#a87a35"/>
+<text x="1415" y="32" fill="#f4c778" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" font-weight="700" letter-spacing=".8">AI CONCEPT MOCKUP · NOT FUNCTIONAL UI</text>
+<rect x="1" y="57" width="215" height="592" fill="#0b1420"/>
+<path d="M216 57V649" stroke="#27384a"/>
+<g font-family="Segoe UI,Arial" font-size="15" fill="#a9b8c8">
+  <rect x="15" y="80" width="185" height="39" rx="8" fill="#123a5c" stroke="#176eaa"/>
+  <rect x="15" y="80" width="4" height="39" rx="2" fill="#2aa7f4"/>
+  <text x="48" y="105" fill="#eaf6ff" font-weight="700">⌂  Dashboard</text>
+  <text x="48" y="153">⚙  Server Settings</text>
+  <text x="48" y="199">▦  Plugins &amp; Mods</text>
+  <text x="48" y="245">◈  Maps &amp; World</text>
+  <text x="48" y="291">♟  Players &amp; Admin</text>
+  <text x="48" y="337">▤  Console &amp; Logs</text>
+  <text x="48" y="383">▣  Backups &amp; Recovery</text>
+  <text x="48" y="429">↻  Updates</text>
+  <text x="48" y="475">⌁  Monitoring</text>
+  <text x="48" y="521">☷  Settings</text>
+</g>
+<path d="M22 562H194" stroke="#29394a"/>
+<path d="M52 605L80 568L108 605H92L80 589L68 605Z" fill="#1c91d9"/>
+<text x="119" y="592" fill="#d9e8f5" font-size="18" font-family="Segoe UI,Arial" font-weight="700">AURORA</text>
+<text x="119" y="609" fill="#75899e" font-size="9" letter-spacing="2" font-family="Segoe UI,Arial">SERVER MANAGER</text>
+
+<text x="250" y="93" fill="#f4f8fc" font-size="28" font-family="Segoe UI,Arial" font-weight="700">Server Overview</text>
+<text x="250" y="116" fill="#8ea1b5" font-size="14" font-family="Segoe UI,Arial">Monitor, control and manage your custom Rust server.</text>
+<rect x="250" y="136" width="430" height="174" rx="13" fill="url(#panel)" stroke="#304457"/>
+<rect x="265" y="151" width="178" height="143" rx="9" fill="url(#scene)"/>
+<circle cx="353" cy="199" r="42" fill="#e5ad72" opacity=".22" filter="url(#shadow)"/>
+<path d="M265 253L303 218L328 239L359 206L392 238L443 207V294H265Z" fill="#1b3032"/>
+<path d="M278 229L303 195L328 229Z" fill="#31484a"/>
+<path d="M314 221L343 172L371 221Z" fill="#263d43"/>
+<rect x="345" y="180" width="45" height="67" fill="#544638"/>
+<path d="M340 182L367 157L395 182Z" fill="#76553d"/>
+<rect x="350" y="160" width="8" height="26" fill="#5d4738"/>
+<rect x="378" y="161" width="8" height="25" fill="#5d4738"/>
+<path d="M347 160L354 146L361 160M375 161L382 147L389 161" fill="#8d6846"/>
+<rect x="362" y="211" width="12" height="36" fill="#18252c"/>
+<text x="462" y="178" fill="#f4f8fc" font-size="23" font-family="Segoe UI,Arial" font-weight="700">Aurora Prim</text>
+<text x="462" y="201" fill="#93a8bc" font-size="13" font-family="Segoe UI,Arial">Custom Rust Server · Concept Environment</text>
+<rect x="462" y="218" width="151" height="27" rx="13" fill="#103d2e" stroke="#287d55"/>
+<circle cx="478" cy="231" r="5" fill="#4bd58b"/>
+<text x="490" y="235" fill="#78e5a9" font-size="12" font-family="Segoe UI,Arial" font-weight="700">ONLINE · CONCEPT</text>
+<text x="462" y="267" fill="#b5c3d0" font-size="12" font-family="Segoe UI,Arial">Map: Aurora Medieval</text>
+<text x="462" y="286" fill="#b5c3d0" font-size="12" font-family="Segoe UI,Arial">Mode: Custom / Modded</text>
+
+<g>
+  <rect x="697" y="136" width="265" height="174" rx="13" fill="url(#panel)" stroke="#304457"/>
+  <text x="718" y="169" fill="#a6b8ca" font-size="13" font-family="Segoe UI,Arial">CPU USAGE</text>
+  <text x="718" y="215" fill="#f4f8fc" font-size="38" font-family="Segoe UI,Arial" font-weight="700">42%</text>
+  <path d="M718 277L745 262L767 269L788 239L811 249L831 229L856 242L878 220L941 204V286H718Z" fill="#087dc6" opacity=".15"/>
+  <path d="M718 277L745 262L767 269L788 239L811 249L831 229L856 242L878 220L941 204" fill="none" stroke="#27a8f4" stroke-width="3"/>
+  <rect x="980" y="136" width="265" height="174" rx="13" fill="url(#panel)" stroke="#304457"/>
+  <text x="1001" y="169" fill="#a6b8ca" font-size="13" font-family="Segoe UI,Arial">MEMORY</text>
+  <text x="1001" y="215" fill="#f4f8fc" font-size="34" font-family="Segoe UI,Arial" font-weight="700">9.8 GB <tspan fill="#8295a8" font-size="18">/ 16 GB</tspan></text>
+  <path d="M1001 277L1028 269L1050 258L1075 267L1095 243L1124 250L1147 225L1171 233L1245 209V286H1001Z" fill="#d38d32" opacity=".15"/>
+  <path d="M1001 277L1028 269L1050 258L1075 267L1095 243L1124 250L1147 225L1171 233L1245 209" fill="none" stroke="#e5a84d" stroke-width="3"/>
+  <rect x="1263" y="136" width="277" height="174" rx="13" fill="url(#panel)" stroke="#304457"/>
+  <text x="1284" y="169" fill="#a6b8ca" font-size="13" font-family="Segoe UI,Arial">PLAYERS ONLINE</text>
+  <text x="1284" y="215" fill="#f4f8fc" font-size="38" font-family="Segoe UI,Arial" font-weight="700">18 <tspan fill="#8295a8" font-size="18">/ 100</tspan></text>
+  <g fill="#218fd2"><rect x="1284" y="254" width="12" height="29" rx="3"/><rect x="1302" y="242" width="12" height="41" rx="3"/><rect x="1320" y="260" width="12" height="23" rx="3"/><rect x="1338" y="230" width="12" height="53" rx="3"/><rect x="1356" y="247" width="12" height="36" rx="3"/><rect x="1374" y="222" width="12" height="61" rx="3"/><rect x="1392" y="239" width="12" height="44" rx="3"/><rect x="1410" y="253" width="12" height="30" rx="3"/><rect x="1428" y="231" width="12" height="52" rx="3"/><rect x="1446" y="245" width="12" height="38" rx="3"/><rect x="1464" y="216" width="12" height="67" rx="3"/><rect x="1482" y="236" width="12" height="47" rx="3"/><rect x="1500" y="226" width="12" height="57" rx="3"/></g>
+</g>
+
+<rect x="250" y="329" width="355" height="247" rx="13" fill="url(#panel)" stroke="#304457"/>
+<text x="272" y="364" fill="#edf4fa" font-size="18" font-family="Segoe UI,Arial" font-weight="700">Server Health</text>
+<g font-family="Segoe UI,Arial" font-size="13">
+  <text x="272" y="401" fill="#8ea1b5">Status</text><text x="575" y="401" text-anchor="end" fill="#65dfa0">● ONLINE · CONCEPT</text>
+  <text x="272" y="434" fill="#8ea1b5">Uptime</text><text x="575" y="434" text-anchor="end" fill="#e2eaf2">3d 14h 27m</text>
+  <text x="272" y="467" fill="#8ea1b5">Server FPS</text><text x="575" y="467" text-anchor="end" fill="#e2eaf2">58.7</text>
+  <text x="272" y="500" fill="#8ea1b5">Network In</text><text x="575" y="500" text-anchor="end" fill="#e2eaf2">11.4 Mbps</text>
+  <text x="272" y="533" fill="#8ea1b5">Network Out</text><text x="575" y="533" text-anchor="end" fill="#e2eaf2">4.9 Mbps</text>
+</g>
+<rect x="625" y="329" width="550" height="247" rx="13" fill="url(#panel)" stroke="#304457"/>
+<text x="649" y="364" fill="#edf4fa" font-size="18" font-family="Segoe UI,Arial" font-weight="700">Live Console / Event Feed</text>
+<rect x="647" y="383" width="506" height="169" rx="8" fill="#09121c" stroke="#26394a"/>
+<g font-family="Consolas,monospace" font-size="12">
+  <text x="665" y="412" fill="#74889d">[12:41:06]</text><text x="763" y="412" fill="#39b8f5">[Server]</text><text x="833" y="412" fill="#d4dee8">Server startup complete.</text>
+  <text x="665" y="438" fill="#74889d">[12:41:08]</text><text x="763" y="438" fill="#e7b14f">[World]</text><text x="833" y="438" fill="#d4dee8">Loaded map: Aurora_Medieval</text>
+  <text x="665" y="464" fill="#74889d">[12:41:12]</text><text x="763" y="464" fill="#56d49a">[Plugins]</text><text x="833" y="464" fill="#d4dee8">Loaded 12 plugins (concept)</text>
+  <text x="665" y="490" fill="#74889d">[12:41:17]</text><text x="763" y="490" fill="#c08bf3">[Event]</text><text x="833" y="490" fill="#d4dee8">Scheduled save completed</text>
+  <text x="665" y="516" fill="#74889d">[12:41:32]</text><text x="763" y="516" fill="#39b8f5">[Server]</text><text x="833" y="516" fill="#d4dee8">Heartbeat OK · 60 TPS target</text>
+</g>
+<rect x="1195" y="329" width="345" height="247" rx="13" fill="url(#panel)" stroke="#304457"/>
+<text x="1219" y="364" fill="#edf4fa" font-size="18" font-family="Segoe UI,Arial" font-weight="700">Quick Actions</text>
+<g font-family="Segoe UI,Arial" font-size="13" font-weight="700">
+  <rect x="1218" y="386" width="143" height="68" rx="9" fill="url(#blue)" stroke="#2599ed"/><text x="1289" y="416" text-anchor="middle" fill="#fff" font-size="17">▶</text><text x="1289" y="438" text-anchor="middle" fill="#fff">Start Server</text>
+  <rect x="1373" y="386" width="143" height="68" rx="9" fill="#352819" stroke="#9c7137"/><text x="1444" y="416" text-anchor="middle" fill="#f5c77b" font-size="17">■</text><text x="1444" y="438" text-anchor="middle" fill="#f5d59d">Stop Server</text>
+  <rect x="1218" y="466" width="143" height="68" rx="9" fill="#1a2a3a" stroke="#3b5064"/><text x="1289" y="496" text-anchor="middle" fill="#dce8f4" font-size="17">↻</text><text x="1289" y="518" text-anchor="middle" fill="#dce8f4">Restart</text>
+  <rect x="1373" y="466" width="143" height="68" rx="9" fill="#1a2a3a" stroke="#3b5064"/><text x="1444" y="496" text-anchor="middle" fill="#dce8f4" font-size="17">▣</text><text x="1444" y="518" text-anchor="middle" fill="#dce8f4">Backup Now</text>
+</g>
+<rect x="216" y="603" width="1383" height="46" fill="#0c1723"/>
+<path d="M216 603H1599" stroke="#293c4f"/>
+<circle cx="250" cy="626" r="5" fill="#43d28d"/>
+<text x="265" y="631" fill="#b9c8d7" font-size="12" font-family="Segoe UI,Arial">Aurora Prim · Concept Environment</text>
+<text x="615" y="631" fill="#8194a8" font-size="12" font-family="Segoe UI,Arial">Players: 18 / 100</text>
+<text x="810" y="631" fill="#8194a8" font-size="12" font-family="Segoe UI,Arial">Uptime: 3d 14h</text>
+<text x="1005" y="631" fill="#8194a8" font-size="12" font-family="Segoe UI,Arial">TPS Target: 60</text>
+<text x="1515" y="631" text-anchor="end" fill="#71869b" font-size="11" font-family="Segoe UI,Arial">EARLY DESIGN EXPLORATION</text>
+</svg>
