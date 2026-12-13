@@ -14,6 +14,21 @@ The image below is an **AI-generated design concept** created to communicate the
 
 ![Aurora Rust Server Manager — AI-generated interface concept](assets/aurora-rust-manager-concept.jpg)
 
+## First utility: read-only server inventory
+
+The repository now includes a small Windows PowerShell diagnostic helper: [Get-RustServerInventory.ps1](tools/Get-RustServerInventory.ps1).
+
+It checks for RustDedicated.exe, server identity folders, server.cfg presence, common Oxide/Carbon plugin folders, backup directories, and available disk space. It can emit JSON. It reports duplicate config keys and sensitive setting names without including configuration values. It does not start or stop servers, modify files, install plugins, or change settings.
+
+Example:
+
+```powershell
+.\tools\Get-RustServerInventory.ps1 -ServerRoot "D:\RustServer"
+.\tools\Get-RustServerInventory.ps1 -ServerRoot "D:\RustServer" -Identity "myserver" -Json
+```
+
+Requires Windows PowerShell 5.1 or PowerShell 7+. See [tools/README.md](tools/README.md) and [the test harness](tests/Test-InventoryScript.ps1).
+
 ## What we're aiming to build
 
 A unified desktop control center for custom Rust servers, with planned capabilities such as:
