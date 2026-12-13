@@ -1,20 +1,7 @@
-# Security Policy
+# Security
 
-Aurora Rust Server Manager is in early development. There is not yet a supported production release.
+This repository currently contains project notes and AI-generated interface concepts. There is no functional server manager or supported software release yet.
 
-## Reporting a security issue
+If you notice a security concern involving this repository, please avoid posting credentials, private player data, or exploit details publicly. Use GitHub's private vulnerability reporting if it is enabled, or contact the maintainers privately through GitHub to request a private reporting channel.
 
-Please do not publish passwords, RCON credentials, API tokens, private player information, or exploitable vulnerability details in a public issue.
-
-If GitHub private vulnerability reporting is enabled for this repository, use that channel. Otherwise, contact the maintainers privately through the GitHub profile before sharing technical details. If no private contact route is available, report only that a security issue exists and request a private channel; do not post exploit steps or secrets publicly.
-
-## Security principles
-
-- Prefer least-privilege access to server files and processes.
-- Never write secrets into logs, screenshots, sample output, or diagnostics.
-- Make destructive operations explicit and require deliberate confirmation.
-- Keep server backups and restore paths separate from the application install.
-- Do not execute downloaded plugins, scripts, or binaries without explicit user action and appropriate trust checks.
-- Treat server configuration, plugin metadata, logs, and network responses as untrusted input.
-
-The initial inventory utility is read-only and intentionally omits configuration values from its report.
+Any future software will need a documented security process before a public release.
