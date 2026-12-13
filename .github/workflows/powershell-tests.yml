@@ -1,0 +1,24 @@
+name: PowerShell inventory tests
+
+on:
+  push:
+    paths:
+      - "tools/**"
+      - "tests/**"
+      - ".github/workflows/powershell-tests.yml"
+  pull_request:
+    paths:
+      - "tools/**"
+      - "tests/**"
+      - ".github/workflows/powershell-tests.yml"
+  workflow_dispatch:
+
+jobs:
+  inventory-tests:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Run read-only inventory tests
+        shell: pwsh
+        run: ./tests/Test-InventoryScript.ps1
