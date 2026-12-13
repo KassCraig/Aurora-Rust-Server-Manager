@@ -1,53 +1,44 @@
-# Roadmap
+# Early Development Roadmap
 
-This roadmap describes the intended direction. Dates and feature scope are not commitments; priorities may change as the project is researched and implemented.
+This is an exploratory roadmap for a project at the concept stage. It is intentionally high-level. Items are ideas and future goals unless explicitly marked complete.
 
-## Phase 0 — Public project and requirements
-- [x] Create a public project repository.
-- [x] Publish the project vision and free-to-use goal.
-- [x] Publish AI-generated interface concepts, clearly labelled as mockups.
-- [ ] Collect feedback from Rust server owners.
-- [ ] Document supported Rust server types, hosting environments, and plugin frameworks.
-- [x] Define an initial Windows inventory workflow with a read-only PowerShell utility.
-- [ ] Choose and document the open-source license before the first software release.
+## Current stage — Concept and direction
+- [x] Create a public project home.
+- [x] Publish an initial product vision.
+- [x] Explore an initial dashboard and settings interface through AI-generated mockups.
+- [ ] Gather feedback from Rust server owners.
+- [ ] Refine the first-release feature scope.
+- [ ] Decide which server environments and plugin frameworks should be considered first.
 
-## Phase 1 — Technical foundation
-- [ ] Select the application framework and packaging approach.
-- [ ] Define a safe local service/agent model for managing server processes.
-- [ ] Design configuration schemas, validation, and change previews.
-- [ ] Establish structured logging, diagnostics, and error reporting.
-- [x] Add a PowerShell test harness for the inventory utility.
-- [ ] Add automated build and test checks for the full desktop application.
+## Next — Design exploration
+- [ ] Explore alternative dashboard layouts.
+- [ ] Sketch the server configuration workflow.
+- [ ] Explore plugin and map management screens.
+- [ ] Define common user workflows and navigation.
+- [ ] Review accessibility and usability with potential server owners.
 
-## Phase 2 — Core server operations
-- [ ] Add server installation and instance registration.
-- [ ] Implement start, stop, restart, and graceful shutdown.
-- [ ] Build a configuration editor with validation.
-- [ ] Add live console output and searchable logs.
-- [ ] Add server health and resource monitoring.
+## Later — Technical planning
+- [ ] Compare desktop application frameworks.
+- [ ] Define how local server instances would be discovered and registered.
+- [ ] Plan safe configuration editing and rollback.
+- [ ] Plan plugin-framework integrations.
+- [ ] Define permissions, credential storage, and backup safeguards.
 
-## Phase 3 — Custom server administration
-- [ ] Add plugin and mod framework integrations where supported.
-- [ ] Add plugin configuration and lifecycle workflows.
-- [ ] Add player and administrator tools.
-- [ ] Add map selection, wipe planning, and world metadata.
-- [ ] Add backup, restore, and update workflows.
+## Future — Prototype
+- [ ] Choose a small, testable first feature.
+- [ ] Build an initial interactive prototype.
+- [ ] Test against a disposable Rust server environment.
+- [ ] Gather feedback and revise the design.
 
-## Phase 4 — Community preview
-- [ ] Publish a testable preview build.
-- [ ] Provide installation, upgrade, and recovery documentation.
-- [ ] Gather community feedback and fix critical issues.
-- [ ] Audit security, permissions, and data handling.
+## Longer term — Community preview
+- [ ] Publish a usable preview.
+- [ ] Document supported environments and limitations.
+- [ ] Select and publish the open-source license.
+- [ ] Release free downloads and source code.
 
-## Phase 5 — First public release
-- [ ] Complete release-readiness and compatibility testing.
-- [ ] Publish the source under the selected open-source license.
-- [ ] Publish free downloadable builds and checksums.
-- [ ] Document supported environments and known limitations.
-
-## Scope principles
-- Keep the core manager free to download and use.
-- Never require users to expose server credentials or private data.
-- Make destructive actions explicit and recoverable where possible.
-- Prefer official or documented integration points.
-- Clearly distinguish verified functionality from planned features.
+## Principles
+- Keep the core manager free to use.
+- Keep private server data and credentials out of the public repository.
+- Make destructive operations deliberate and recoverable.
+- Clearly label mockups, prototypes, and completed functionality.
+- Let real server-owner feedback guide the feature set.
