@@ -6,13 +6,19 @@ We're exploring a better way to run custom Rust servers: one modern desktop inte
 
 The idea comes from hands-on experience operating custom Rust servers. We want to make the day-to-day work easier for server owners, especially people managing heavily customized or modded communities.
 
-> **Current stage: Early concept development.** This repository is currently a project landing page, visual interface explorations, and planning notes. There is no functional manager, installer, or released software yet. The screens below are AI-generated concept mockups, not screenshots of a working application.
+> **Current stage: Early concept development.** This repository is currently a project landing page, visual interface explorations, and planning notes. There is no functional manager, installer, or released software yet. The screens below are static concept mockups, not screenshots of a working application.
 
 ## Early interface exploration
 
-These AI-generated mockups illustrate one possible direction for the application. Layouts, labels, metrics, and example server content are illustrative and will change as the design develops.
+These high-resolution, scalable concept mockups illustrate one possible direction for the application. Layouts, labels, metrics, and example server content are illustrative and will change as the design develops.
 
-![Aurora Rust Server Manager — early AI interface concept](assets/aurora-rust-manager-concept.jpg)
+### Server dashboard
+
+![Aurora Rust Server Manager — dashboard concept](assets/dashboard-preview.svg)
+
+### Server configuration
+
+![Aurora Rust Server Manager — server settings concept](assets/server-settings-preview.svg)
 
 ## What we're exploring
 
