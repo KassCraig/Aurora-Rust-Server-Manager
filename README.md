@@ -1,82 +1,54 @@
 # Aurora Rust Server Manager
 
-**A free, modern server-management experience for Rust community server owners.**
+**A new, free server-management project for the Rust community.**
 
-Aurora Rust Server Manager is an independent project exploring a better way to create, configure, operate, and maintain custom Rust servers through one clear graphical interface.
+We're exploring a better way to run custom Rust servers: one modern desktop interface for server settings, plugins, maps, players, live console, backups, and monitoring.
 
-Our goal is simple: make powerful custom-server administration easier to understand and easier to operate—without forcing server owners to live in scattered configuration files, terminal windows, and disconnected tools.
+The idea comes from hands-on experience operating custom Rust servers. We want to make the day-to-day work easier for server owners, especially people managing heavily customized or modded communities.
 
-> **Project status: Early concept / planning.** This repository currently contains the public project vision, design concepts, and roadmap. The manager is not yet a functional released application. Features described below are planned goals, not claims of completed functionality.
+> **Current stage: Early concept development.** This repository is currently a project landing page, visual interface explorations, and planning notes. There is no functional manager, installer, or released software yet. The screens below are AI-generated concept mockups, not screenshots of a working application.
 
-## Interface concepts
+## Early interface exploration
 
-The image below is an **AI-generated design concept** created to communicate the direction of the interface. It is not a screenshot of a working application, and the example server metrics, plugin names, controls, and map are illustrative only.
+These AI-generated mockups illustrate one possible direction for the application. Layouts, labels, metrics, and example server content are illustrative and will change as the design develops.
 
-![Aurora Rust Server Manager — AI-generated interface concept](assets/aurora-rust-manager-concept.jpg)
+![Aurora Rust Server Manager — early AI interface concept](assets/aurora-rust-manager-concept.jpg)
 
-## First utility: read-only server inventory
+## What we're exploring
 
-The repository now includes a small Windows PowerShell diagnostic helper: [Get-RustServerInventory.ps1](tools/Get-RustServerInventory.ps1).
+- **Dashboard:** server status, player count, performance, and quick actions.
+- **Server settings:** an easier way to view and edit gameplay and launch configuration.
+- **Plugins and mods:** a central place to organize supported extensions.
+- **Maps and worlds:** map selection, wipe planning, and world information.
+- **Players and admins:** player activity and common administration tools.
+- **Console and logs:** a readable live view of server activity.
+- **Backups and recovery:** safer ways to protect and restore server data.
+- **Monitoring:** CPU, memory, network, uptime, and server health.
 
-It checks for RustDedicated.exe, server identity folders, server.cfg presence, common Oxide/Carbon plugin folders, backup directories, and available disk space. It can emit JSON. It reports duplicate config keys and sensitive setting names without including configuration values. It does not start or stop servers, modify files, install plugins, or change settings.
+These are design goals, not implemented features. The initial scope and technical approach are still being explored.
 
-Example:
+## Why we're exploring it
 
-```powershell
-.\tools\Get-RustServerInventory.ps1 -ServerRoot "D:\RustServer"
-.\tools\Get-RustServerInventory.ps1 -ServerRoot "D:\RustServer" -Identity "myserver" -Json
-```
+Running a custom Rust server can mean jumping between configuration files, console windows, plugin tools, map utilities, and separate monitoring applications. We think there is room for a cleaner, more unified experience.
 
-Requires Windows PowerShell 5.1 or PowerShell 7+. See [tools/README.md](tools/README.md) and [the test harness](tests/Test-InventoryScript.ps1).
+Aurora Prim is our private real-world Rust server environment. This public repository is a separate project for exploring a manager that could eventually benefit the wider Rust community. Private server code, credentials, player information, and internal Aurora implementation will remain private.
 
-## What we're aiming to build
+## Free to use
 
-A unified desktop control center for custom Rust servers, with planned capabilities such as:
+Our intention is to make the completed manager **free to download and use**. We also intend to publish its source under an open-source license before the first full release. The exact license and release details will be chosen as development progresses.
 
-- **Server control:** start, stop, restart, graceful shutdown, and server process status.
-- **Configuration editor:** manage server identity, gameplay rules, rates, world settings, and launch options with clear validation.
-- **Plugin and mod management:** discover, install, update, enable, disable, and configure supported plugin frameworks where their APIs and licenses permit.
-- **Live console and logs:** readable event streams, searchable logs, error visibility, and useful diagnostics.
-- **Players and administration:** player activity, moderation workflows, permissions, and admin tools.
-- **World and map tools:** map selection, wipe planning, world metadata, and custom-map workflows.
-- **Backups and recovery:** scheduled backups, restore points, and safer update procedures.
-- **Monitoring:** server health, CPU and memory usage, player counts, network activity, uptime, and performance history.
-- **Extensible design:** a modular foundation so additional tools and integrations can be added without turning the manager into an unmaintainable collection of buttons.
+## Project notes
 
-The exact feature set will be refined through development and community feedback.
+- [Roadmap](ROADMAP.md) — the broad steps we're considering.
+- [Early technical direction](docs/TECHNICAL-DIRECTION.md) — initial ideas, not final architecture.
+- [Contributing](CONTRIBUTING.md) — how to share feedback and suggestions.
 
-## Why we're starting this
+We'd especially like to hear from Rust server owners about the most frustrating parts of managing a custom server.
 
-We operate and develop custom Rust server experiences ourselves. Working on Aurora Prim has made the friction of server administration very tangible: owners need a practical way to manage custom rules, plugins, maps, player activity, updates, and recovery without juggling a dozen separate workflows.
-
-We want to turn those lessons into a tool that can help the wider Rust server community—not just our own server.
-
-Aurora Prim is a private development and testing environment. This public repository is a separate project. We will not publish proprietary server code, private configurations, credentials, player data, or other internal Aurora technology here.
-
-## Free and open-source commitment
-
-Our intention is to make the completed manager **free to download and use**, with its source code made available to the community under an open-source license before the first release. We do not plan to put the core server-management application behind a paid download or subscription.
-
-The exact license and distribution details will be selected and documented before the first software release. Until a license is added, this repository is a public project page and its contents remain subject to the default copyright rules.
-
-## Development status
-
-This project is at the concept and planning stage. There is no production-ready installer or functional manager available yet.
-
-See [ROADMAP.md](ROADMAP.md) for the intended development phases and [CONTRIBUTING.md](CONTRIBUTING.md) for how to follow the project and provide feedback.
-
-## Community input
-
-Rust server owners know their workflows best. We want feedback on the repetitive, confusing, or fragile parts of running a modded or custom server.
-
-- Open a GitHub Issue to suggest a feature or report a problem with this project page.
-- Share your server-management workflow and the tools you currently rely on.
-- Be specific about which Rust server version and plugin framework your suggestion concerns.
-
-## Project independence
+## Independence
 
 Aurora Rust Server Manager is an independent community project and is not affiliated with, endorsed by, or sponsored by Facepunch Studios. Rust is a trademark of its respective owner.
 
 ---
 
-**Built from real custom-server experience. Intended for the wider Rust community. Free to use when released.**
+**Early ideas. Real server-owner experience. Aiming to be free for the community.**
