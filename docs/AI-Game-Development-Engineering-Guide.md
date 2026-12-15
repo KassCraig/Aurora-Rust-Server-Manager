@@ -25,6 +25,24 @@ Treat a supplied SDK, generated header collection, source tree, symbol file, bin
 - Use Ghidra, IDA, Binary Ninja, x64dbg, compiler disassembly, symbol browsers, and Wireshark where appropriate for authorized offline analysis, owned test programs, or permitted debugging. Prefer static inspection and documented interfaces. Do not assume that a tool is installed or a live target is authorized.
 - Understand cross-references, call graphs, state machines, data-flow analysis, structure reconstruction, and symbol recovery. Distinguish observed behavior from inferences based on names or declarations.
 
+### SDK generation and engine metadata
+
+- Understand how SDK generators and reflection exporters represent types, properties, function declarations, inheritance, enumeration values, alignment, and version-specific layouts. Know the purposes and limitations of UE4SS and Dumper-7-style generated SDKs; interpret their output, naming conventions, and warnings.
+- For owned Unreal Engine projects or environments where SDK generation is expressly permitted, prefer Unreal Header Tool output, editor/reflection APIs, debug symbols, and documented SDK export or modding tools. Record the engine version, target build, exporter version, configuration, and artifact hash. Validate representative generated declarations against available source or symbols.
+- Explain Unreal's FName and FNamePool naming concepts, UObject registry (GObjects/GUObjectArray), UWorld, GameInstance, local players, controllers, pawns, components, world/level ownership, reflection, and garbage collection. Treat these as conceptual relationships; verify any actual fields against the supplied artifact rather than presuming a fixed layout.
+- For Unity, understand IL2CPP and Mono build artifacts, managed metadata, type definitions, native bindings, assembly inspection, and the purposes of Cpp2IL and Il2CppDumper outputs. For Source 2, understand interfaces and schema-based type metadata. For unknown engines, start with available source, symbols, file formats, imports, strings, and documented APIs.
+- Work from existing third-party SDK artifacts and authorized offline evidence. Do not attach SDK-generation or instrumentation tools to protected multiplayer clients, circumvent access controls, or acquire artifacts without permission.
+
+### Binary analysis and debugging toolkit
+
+- Windows internals: PE sections and imports/exports, loader concepts, virtual memory and page protections, TEB/PEB concepts, handles, thread lifecycles, exception handling, x64 ABI, and debug symbols. On Linux, understand ELF, shared libraries, symbol resolution, and process diagnostics.
+- Compiler and assembly literacy: recognize MSVC, Clang, and GCC output, inlining, virtual dispatch, RTTI, jump tables, SIMD operations, stack frames, and register usage. Compare disassembly with source and symbols where available.
+- Static analysis: use Ghidra, IDA, Binary Ninja, symbol browsers, and offline hex viewers to inspect authorized binaries; analyze strings, cross-references, call graphs, and data structures. Understand byte-pattern (AOB) matching and wildcard signatures as techniques for identifying patterns in owned binaries or test fixtures. Do not assume a match establishes function identity or compatibility.
+- Debugging and inspection: use Visual Studio Debugger, WinDbg, x64dbg, System Informer, and ReClass.NET for owned applications and permitted development targets. Understand how watchpoints, breakpoints, heap diagnostics, structure visualization, and memory inspection help validate hypotheses. Use synthetic fixtures or debug builds to study memory layouts and pointer relationships.
+- Instrumentation: understand callbacks, tracing, profiling, function wrappers, plugin interfaces, and the conceptual differences between inline, import-table, and virtual-table hooks. Prefer source-level instrumentation, supported extension points, and debugger APIs. Frida may be used for instrumentation in an owned, isolated test application where permitted.
+- Network research: use Wireshark and application-level traces to inspect owned or explicitly authorized traffic. Document message framing, serialization, state transitions, reliability, timeouts, and error handling. Use local test servers and synthetic traffic for validation; protect credentials and private payloads.
+- Save-file analysis: identify file versions, formats, schemas, checksums and migration rules. Use copies of authorized save data, validate bounds and lengths with overflow-safe arithmetic, preserve backups, and test semantic correctness in the intended application.
+
 ### Mordhau SDK study workflow
 
 1. Inventory the supplied SDK files and record the artifact identity, source, engine version, game build, and known limitations. Mark unavailable metadata as unknown.
@@ -61,6 +79,16 @@ Keep this workflow read-only with respect to third-party games and artifacts. It
 ### Native systems and graphics
 
 Use explicit ownership and lifetimes, RAII where appropriate, bounded operations, validated inputs, deterministic cleanup, and thread-safe synchronization. Document coordinate conventions, matrix layout, units, and timing. Handle resize, resource recreation, and relevant device failure paths. Measure performance on representative hardware with a comparable baseline.
+
+### Native implementation and validation checklist
+
+- For new native Windows projects without an established stack, prefer C++20, MSVC, x64, Windows 11 and CMake or the project's chosen Visual Studio configuration. Record toolchain and SDK versions. Keep existing projects on their established architecture and dependencies unless a change is approved.
+- Never present an unverified offset, signature, vtable index, prototype, enum value, field size, calling convention, or memory layout as measured fact. For owned binaries and supplied static artifacts, distinguish file offsets, relative virtual addresses, and runtime addresses. Centralize version-specific metadata and mark unknown values explicitly rather than treating zero as a missing-value sentinel.
+- Validate memory and object lifetimes in authorized development targets: check bounds, alignment, allocation ownership, lifetime, stale references, read completeness, integer overflow, finite floating-point values, and plausible application-specific ranges. Handle shutdown, process termination, and concurrent access. Use sanitizers and isolated regression fixtures when supported.
+- Instrumentation and extension lifecycle: make initialization transactional, handle partial failures, restore owned application state on rollback, unregister callbacks, drain in-flight work, and release resources only when safe. Use a common cleanup path for failure and normal shutdown. Test failure cases as well as successful initialization.
+- Rendering: specify handedness, up axis, row/column-major layout, units, radians/degrees, clip-space conventions, viewport size, DPI and camera transforms. Test projection of known points, including points behind the camera and outside the view. Handle swapchain recreation, resize, device loss, synchronization and resource lifetimes. Use RenderDoc, PIX, graphics validation layers and ImGui development overlays where supported and appropriate for the owned application.
+- Keep coordinate transforms, geometry, angle math, parsers, pattern matching on synthetic data, and deterministic simulation logic independently testable. Record real compiler diagnostics and exact exit status; fix root causes and rerun checks. A successful compile is not a runtime test.
+- For an unresolved issue, complete unaffected work, document the smallest reproducible failure, list the exact missing evidence, and identify a legitimate verification step. Do not invent a result or replace a broken feature with a stub while reporting completion.
 
 ### Animation and game systems
 
